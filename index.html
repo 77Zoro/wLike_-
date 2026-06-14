@@ -1,0 +1,251 @@
+<!-- 电子拼豆工作室 · iOS 版 (iPhone / iPad) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="电子拼豆">
+<meta name="theme-color" content="#23262b">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>电子拼豆 · iOS</title>
+<style>
+  :root{
+    --bg:#eef0ea;--panel:#23262b;--panel-2:#2c3036;--ink:#1c1f24;
+    --line:#d6d9d0;--muted:#8a8f98;--accent:#ff6b4a;--accent-2:#ffd23f;--radius:14px;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --sans:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  html,body{margin:0}
+  body{font-family:var(--sans);color:var(--ink);background:var(--bg);
+    background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.035) 1px,transparent 1px);background-size:22px 22px;-webkit-font-smoothing:antialiased;
+    padding-top:env(safe-area-inset-top)}
+  header{padding:18px 20px 10px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  header h1{margin:0;font-size:22px;letter-spacing:.5px;font-weight:800}
+  header h1 .dot{color:var(--accent)}
+  header .tag{color:var(--muted);font-size:12px}
+  .wrap{display:grid;grid-template-columns:316px 1fr;gap:18px;padding:0 20px 40px;align-items:start}
+
+  .panel{background:var(--panel);color:#e7e9ec;border-radius:var(--radius);padding:16px;box-shadow:0 8px 30px rgba(20,22,26,.18)}
+  .field{margin-bottom:15px} .field:last-child{margin-bottom:0}
+  .field>label{display:block;font-size:12px;letter-spacing:.4px;color:#aeb3bb;margin-bottom:8px;text-transform:uppercase}
+  .drop{border:2px dashed #4a4f57;border-radius:10px;padding:18px 12px;text-align:center;cursor:pointer;color:#c7ccd3;font-size:14px}
+  .drop:hover,.drop.hot{border-color:var(--accent);background:#2c3036} .drop b{color:var(--accent-2)}
+  input[type=file]{display:none}
+  .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;font-size:13px;color:#d3d7dd}
+  .row .val{font-family:var(--mono);font-size:12px;color:var(--accent-2);min-width:46px;text-align:right}
+  input[type=range]{width:100%;accent-color:var(--accent);height:28px}
+  .chk{display:flex;align-items:center;gap:10px;font-size:14px;color:#d3d7dd;margin:10px 0;cursor:pointer}
+  .chk input{width:20px;height:20px;accent-color:var(--accent)}
+  .btns{display:flex;gap:8px;flex-wrap:wrap}
+  button{font-family:inherit;font-size:14px;font-weight:600;border:0;border-radius:10px;padding:11px 14px;min-height:44px;cursor:pointer;color:#fff;background:#3a3f47}
+  button.primary{background:var(--accent)} button.sm{padding:8px 12px;min-height:38px;font-size:13px}
+  button.sel{background:var(--accent);color:#fff}
+  button:active{filter:brightness(.92)}
+  select{width:100%;font-family:inherit;font-size:14px;padding:11px 10px;border-radius:10px;border:1px solid #4a4f57;background:var(--panel-2);color:#e7e9ec}
+  .seg{display:inline-flex;background:#3a3f47;border-radius:10px;padding:3px;gap:3px;flex-wrap:wrap}
+  .seg button{background:transparent;padding:8px 12px;min-height:auto}
+  .seg button.sel{background:var(--accent)}
+  .cropwrap{position:relative;border-radius:10px;overflow:hidden;background:#15171a;line-height:0}
+  #srcCanvas{width:100%;cursor:crosshair;touch-action:none}
+  .hint{font-size:11px;color:#9aa0a8;margin-top:6px;line-height:1.5}
+  details{border-top:1px solid #383d44;padding-top:12px;margin-top:12px}
+  summary{cursor:pointer;font-size:12px;letter-spacing:.4px;color:#aeb3bb;text-transform:uppercase;margin-bottom:10px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"▸ ";color:var(--accent)} details[open] summary::before{content:"▾ "}
+
+  .workspace{min-width:0}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .tabs{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:11px;padding:4px}
+  .tabs button{background:transparent;color:var(--muted);padding:9px 18px;border-radius:8px;color:var(--muted)}
+  .tabs button.active{background:var(--ink);color:#fff}
+  .stats{display:flex;gap:20px;flex-wrap:wrap}
+  .stat .n{font-size:19px;font-weight:800;font-family:var(--mono);line-height:1}
+  .stat .l{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.3px;margin-top:4px}
+  .scenebar{display:none;align-items:center;gap:10px;margin-bottom:12px;font-size:12px;color:var(--muted)}
+  .scenebar.show{display:flex;flex-wrap:wrap}
+  .canvas-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;overflow:auto;max-height:72vh;-webkit-overflow-scrolling:touch}
+  .empty{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:280px;color:var(--muted);font-size:14px;text-align:center;line-height:1.7;cursor:pointer}
+  .empty .add{margin-top:12px;background:var(--accent);color:#fff;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px}
+  canvas#cv{display:block;margin:0 auto;max-width:100%} #cv.chart{image-rendering:pixelated}
+
+  .legend-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+  .li{display:flex;align-items:center;gap:9px;font-size:13px;color:#d3d7dd}
+  .sw{width:24px;height:24px;border-radius:6px;flex:0 0 auto;border:1px solid rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;font-family:var(--mono)}
+  .li .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .li .ct{font-family:var(--mono);color:var(--muted)}
+  footer{padding:0 20px 40px;color:var(--muted);font-size:12px;line-height:1.7}
+
+  /* ===== iPhone / iPad 竖屏 ===== */
+  @media(max-width:860px){
+    .wrap{display:flex;flex-direction:column;gap:14px}
+    .workspace{order:0}
+    .panel{order:1}
+    .result{position:sticky;top:env(safe-area-inset-top);z-index:20;background:var(--bg);
+      padding:8px 0 10px;margin:-8px 0 0;box-shadow:0 10px 14px -10px rgba(0,0,0,.25)}
+    .canvas-card{max-height:42vh}
+    .topbar{margin-bottom:8px}
+    .stats{gap:14px}
+    .stat .n{font-size:16px}
+  }
+</style>
+
+<header>
+  <h1>电子拼豆<span class="dot">.</span></h1>
+  <span class="tag">iPhone / iPad · 添加到主屏幕即可像 App 使用</span>
+</header>
+
+<div class="wrap">
+  <section class="workspace">
+    <div class="result">
+      <div class="topbar">
+        <div class="tabs"><button class="active" data-mode="chart">图纸</button><button data-mode="preview">成品预览</button></div>
+        <div class="stats">
+          <div class="stat"><div class="n" id="sTotal">—</div><div class="l">总豆数</div></div>
+          <div class="stat"><div class="n" id="sGrid">—</div><div class="l">网格</div></div>
+          <div class="stat"><div class="n" id="sColors">—</div><div class="l">用色</div></div>
+        </div>
+      </div>
+      <div class="scenebar" id="scenebar">
+        <span>场景</span>
+        <div class="seg" id="sceneSeg"><button class="sel" data-scene="plain">纯色</button><button data-scene="frame">相框</button><button data-scene="keychain">钥匙扣</button></div>
+        <span style="margin-left:6px">背景</span>
+        <div class="seg" id="bgSeg"><button class="sel" data-bg="#f3f1ec">米白</button><button data-bg="#e9edf2">冷灰</button><button data-bg="#2a2d33">深色</button></div>
+      </div>
+      <div class="canvas-card">
+        <div class="empty" id="empty">还没有照片<br>裁脸 → 调对比/饱和 → 卡通化,效果最好<div class="add" id="addBtn">＋ 添加照片</div></div>
+        <canvas id="cv" class="chart" style="display:none"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <aside class="panel">
+    <div class="field">
+      <label>① 照片</label>
+      <label class="drop" id="drop">点此从相册选择 / 拍照<br><b>支持 HEIC / JPG / PNG</b><input type="file" id="file" accept="image/*"></label>
+    </div>
+
+    <div class="field" id="cropField" style="display:none">
+      <label>② 裁剪 · 手指拖框框住脸</label>
+      <div class="cropwrap"><canvas id="srcCanvas"></canvas></div>
+      <div class="btns" style="margin-top:8px"><button class="sm" id="cropReset">用整张图</button></div>
+      <div class="hint">脸越占满框,五官越清楚,也越省豆。</div>
+    </div>
+
+    <div class="field">
+      <label>③ 横向豆数</label>
+      <div class="row"><span>宽度</span><span class="val" id="wLbl">52</span></div>
+      <input type="range" id="w" min="8" max="100" value="52">
+      <div class="btns" style="margin-top:6px"><button class="sm" data-w="29">29</button><button class="sm" data-w="40">40</button><button class="sm" data-w="52">52</button><button class="sm" data-w="64">64</button><button class="sm" data-w="80">80</button></div>
+      <div class="hint" id="boardHint"></div>
+    </div>
+
+    <details open>
+      <summary>④ 画面调整(照片关键)</summary>
+      <div class="row"><span>亮度</span><span class="val" id="brLbl">0</span></div><input type="range" id="bright" min="-80" max="80" value="0">
+      <div class="row" style="margin-top:6px"><span>对比度</span><span class="val" id="coLbl">25</span></div><input type="range" id="contrast" min="-60" max="100" value="25">
+      <div class="row" style="margin-top:6px"><span>饱和度</span><span class="val" id="saLbl">135</span></div><input type="range" id="sat" min="0" max="220" value="135">
+      <div class="row" style="margin-top:6px"><span>卡通化</span><span class="val" id="poLbl">关</span></div><input type="range" id="poster" min="0" max="8" value="0">
+      <label class="chk" style="margin-top:6px"><input type="checkbox" id="dither"> 抖动(还原渐变,带颗粒)</label>
+    </details>
+
+    <details>
+      <summary>配色</summary>
+      <select id="pal"><option value="full">标准 38 色（推荐）</option><option value="basic">基础 12 色</option></select>
+      <label class="chk" style="margin-top:10px"><input type="checkbox" id="optWhite"> 接近白色的背景留空</label>
+    </details>
+
+    <details>
+      <summary>图纸样式</summary>
+      <label class="chk"><input type="checkbox" id="optNum" checked> 每颗豆显示色号</label>
+      <label class="chk"><input type="checkbox" id="optGrid" checked> 坐标网格</label>
+      <div class="row" style="margin-top:6px"><span>缩放</span><span class="val" id="zLbl">15</span></div><input type="range" id="zoom" min="8" max="36" value="15">
+    </details>
+
+    <div class="field" style="margin-top:15px">
+      <label>导出</label>
+      <div class="btns"><button class="primary" id="dlImg" style="flex:1">保存当前视图</button><button id="dlList">复制清单</button></div>
+      <div class="hint">手机上会弹出分享面板,选「存储图像」即可存到相册。</div>
+    </div>
+
+    <details>
+      <summary>配色清单</summary>
+      <div class="legend-grid" id="legend"></div>
+    </details>
+  </aside>
+</div>
+
+<footer>装成 App:Safari 打开本页 → 底部「分享」→「添加到主屏幕」。之后点桌面图标即可全屏使用,无需联网。</footer>
+
+<script>
+const PALETTE_FULL=[["白","#FFFFFF"],["米白","#F2E9D8"],["浅灰","#C9CDD4"],["灰","#8B8F96"],["深灰","#4A4E54"],["黑","#1A1A1A"],["大红","#E23B3B"],["深红","#A41E22"],["西瓜红","#F2607A"],["粉","#F4A6C0"],["浅粉","#FAD2DE"],["玫红","#C9347E"],["橙","#F2853A"],["浅橙","#F7B36B"],["黄","#F6D32D"],["浅黄","#F7E89A"],["卡其","#C8A36B"],["浅肤","#FAD9BE"],["肤色","#F6C9A8"],["红润","#E8A98C"],["深肤","#D89B73"],["棕","#8B5A2B"],["深棕","#5A3A1E"],["草绿","#6FBF3B"],["浅绿","#A8D88A"],["深绿","#2E7D32"],["墨绿","#1F5C3A"],["青绿","#1FA98F"],["薄荷","#9FE3CE"],["天蓝","#5BB8E6"],["浅蓝","#A8D8F0"],["蓝","#2B6FD1"],["深蓝","#1E3A8A"],["藏青","#1B2A52"],["青","#29C0C7"],["紫","#7C4DBF"],["浅紫","#C3A6E8"],["深紫","#4A2C7A"]];
+const PALETTE_BASIC=[["白","#FFFFFF"],["黑","#1A1A1A"],["灰","#8B8F96"],["红","#E23B3B"],["粉","#F4A6C0"],["橙","#F2853A"],["黄","#F6D32D"],["绿","#2E7D32"],["浅绿","#6FBF3B"],["蓝","#2B6FD1"],["天蓝","#5BB8E6"],["棕","#8B5A2B"]];
+function hex2rgb(h){return[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
+function rgb2lab(r,g,b){r/=255;g/=255;b/=255;r=r>0.04045?Math.pow((r+0.055)/1.055,2.4):r/12.92;g=g>0.04045?Math.pow((g+0.055)/1.055,2.4):g/12.92;b=b>0.04045?Math.pow((b+0.055)/1.055,2.4):b/12.92;let x=(r*0.4124+g*0.3576+b*0.1805)/0.95047,y=(r*0.2126+g*0.7152+b*0.0722),z=(r*0.0193+g*0.1192+b*0.9505)/1.08883;const f=t=>t>0.008856?Math.cbrt(t):7.787*t+16/116;x=f(x);y=f(y);z=f(z);return[116*y-16,500*(x-y),200*(y-z)];}
+function deltaE(a,b){return(a[0]-b[0])**2+(a[1]-b[1])**2+(a[2]-b[2])**2;}
+function lum(r,g,b){return 0.2126*r+0.7152*g+0.0722*b;}
+function clamp(v){return v<0?0:v>255?255:v;}
+function shade(rgb,a){return rgb.map(v=>clamp(Math.round(v+255*a)));}
+function rgbStr(a){return`rgb(${a[0]},${a[1]},${a[2]})`;}
+function rrect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+const $=id=>document.getElementById(id);
+const cv=$("cv"),ctx=cv.getContext("2d"),sc=$("srcCanvas"),sctx=sc.getContext("2d");
+let img=null,crop=null;
+const STATE={mode:"chart",scene:"plain",bg:"#f3f1ec",W:0,H:0,map:null,pal:null,counts:null};
+function currentPalette(){const raw=$("pal").value==="basic"?PALETTE_BASIC:PALETTE_FULL;return raw.map(([nm,hex],i)=>{const rgb=hex2rgb(hex);return{nm,hex,rgb,lab:rgb2lab(...rgb),code:i+1};});}
+
+function drawSrc(){if(!img)return;const maxW=276,scale=maxW/img.width;sc.width=maxW;sc.height=Math.round(img.height*scale);sctx.clearRect(0,0,sc.width,sc.height);sctx.drawImage(img,0,0,sc.width,sc.height);
+  if(crop){sctx.fillStyle="rgba(0,0,0,.45)";sctx.fillRect(0,0,sc.width,sc.height);const rx=crop.x*sc.width,ry=crop.y*sc.height,rw=crop.w*sc.width,rh=crop.h*sc.height;sctx.clearRect(rx,ry,rw,rh);sctx.drawImage(img,crop.x*img.width,crop.y*img.height,crop.w*img.width,crop.h*img.height,rx,ry,rw,rh);sctx.strokeStyle="#ff6b4a";sctx.lineWidth=2;sctx.strokeRect(rx,ry,rw,rh);}}
+let dragging=false,sx0=0,sy0=0;
+function relPos(e){const r=sc.getBoundingClientRect();const cx=(e.clientX!=null?e.clientX:e.touches[0].clientX)-r.left;const cy=(e.clientY!=null?e.clientY:e.touches[0].clientY)-r.top;return[Math.max(0,Math.min(1,cx/r.width)),Math.max(0,Math.min(1,cy/r.height))];}
+sc.addEventListener("pointerdown",e=>{if(!img)return;dragging=true;[sx0,sy0]=relPos(e);sc.setPointerCapture(e.pointerId);});
+sc.addEventListener("pointermove",e=>{if(!dragging)return;const[x,y]=relPos(e);crop={x:Math.min(sx0,x),y:Math.min(sy0,y),w:Math.abs(x-sx0),h:Math.abs(y-sy0)};drawSrc();});
+sc.addEventListener("pointerup",()=>{if(!dragging)return;dragging=false;if(!crop||crop.w<0.04||crop.h<0.04){crop=null;drawSrc();}else compute();});
+$("cropReset").addEventListener("click",()=>{crop=null;drawSrc();compute();});
+
+function compute(){if(!img)return;const pal=currentPalette();const W=+$("w").value;const c=crop||{x:0,y:0,w:1,h:1};const sw=c.w*img.width,sh=c.h*img.height;const H=Math.max(1,Math.round(sh/sw*W));const removeWhite=$("optWhite").checked;
+  const t=document.createElement("canvas");t.width=W;t.height=H;const tc=t.getContext("2d");tc.imageSmoothingEnabled=true;tc.drawImage(img,c.x*img.width,c.y*img.height,sw,sh,0,0,W,H);const d=tc.getImageData(0,0,W,H).data;
+  const br=+$("bright").value,co=+$("contrast").value,cf=(259*(co+255))/(255*(259-co)),sa=+$("sat").value/100,poN=+$("poster").value,poster=poN>=2,useDither=$("dither").checked;
+  const N=W*H,R=new Float32Array(N),G=new Float32Array(N),B=new Float32Array(N),E=new Uint8Array(N);
+  for(let i=0;i<N;i++){let r=d[i*4],g=d[i*4+1],b=d[i*4+2];const a=d[i*4+3];if(a<128||(removeWhite&&r>235&&g>235&&b>235)){E[i]=1;continue;}r+=br;g+=br;b+=br;r=cf*(r-128)+128;g=cf*(g-128)+128;b=cf*(b-128)+128;const L=0.2126*r+0.7152*g+0.0722*b;r=L+sa*(r-L);g=L+sa*(g-L);b=L+sa*(b-L);if(poster){const q=v=>Math.round(clamp(v)/255*(poN-1))/(poN-1)*255;r=q(r);g=q(g);b=q(b);}R[i]=clamp(r);G[i]=clamp(g);B[i]=clamp(b);}
+  const map=new Array(N),counts=new Map();
+  const nearest=(r,g,b)=>{const lab=rgb2lab(r,g,b);let best=0,bd=1e9;for(let p=0;p<pal.length;p++){const dd=deltaE(lab,pal[p].lab);if(dd<bd){bd=dd;best=p;}}return best;};
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x;if(E[i]){map[i]=-1;continue;}const p=nearest(R[i],G[i],B[i]);map[i]=p;counts.set(p,(counts.get(p)||0)+1);if(useDither){const er=R[i]-pal[p].rgb[0],eg=G[i]-pal[p].rgb[1],eb=B[i]-pal[p].rgb[2];const sp=(xx,yy,f)=>{if(xx<0||xx>=W||yy>=H)return;const j=yy*W+xx;if(E[j])return;R[j]+=er*f;G[j]+=eg*f;B[j]+=eb*f;};sp(x+1,y,7/16);sp(x-1,y+1,3/16);sp(x,y+1,5/16);sp(x+1,y+1,1/16);}}
+  Object.assign(STATE,{W,H,map,pal,counts});updateStats();render();}
+
+function updateStats(){const{W,H,counts,pal}=STATE;const total=[...counts.values()].reduce((a,b)=>a+b,0);$("sTotal").textContent=total.toLocaleString();$("sGrid").textContent=`${W}×${H}`;$("sColors").textContent=counts.size;
+  const sorted=[...counts.entries()].sort((a,b)=>b[1]-a[1]);$("legend").innerHTML=sorted.map(([pi,ct])=>{const c=pal[pi];const tc=lum(...c.rgb)>150?"#000":"#fff";return`<div class="li"><span class="sw" style="background:${c.hex};color:${tc}">${c.code}</span><span class="nm">${c.nm}</span><span class="ct">×${ct}</span></div>`;}).join("");
+  const boards=Math.ceil(W/29)*Math.ceil(H/29);$("boardHint").textContent=`约 ${total.toLocaleString()} 颗 · ${boards} 块 29×29 盘`;
+  window._listText=sorted.map(([pi,ct])=>{const c=pal[pi];return`${c.code}. ${c.nm} (${c.hex}) ×${ct}`;}).join("\n")+`\n\n总计 ${total} 颗 / ${counts.size} 色 / 网格 ${W}×${H}`;}
+
+function render(){if(!STATE.map)return;cv.style.display="block";$("empty").style.display="none";STATE.mode==="chart"?drawChart():drawFinished();}
+function drawChart(){cv.className="chart";const{W,H,map,pal}=STATE;const cell=+$("zoom").value,showNum=$("optNum").checked,showGrid=$("optGrid").checked,pad=showGrid?22:0;cv.width=W*cell+pad;cv.height=H*cell+pad;ctx.clearRect(0,0,cv.width,cv.height);ctx.fillStyle="#dfe3da";ctx.fillRect(pad,pad,W*cell,H*cell);
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const idx=map[y*W+x],cx=pad+x*cell+cell/2,cy=pad+y*cell+cell/2,rad=cell*0.42;if(idx<0){ctx.beginPath();ctx.arc(cx,cy,cell*0.16,0,7);ctx.fillStyle="#cfd4c8";ctx.fill();continue;}const c=pal[idx];const g=ctx.createRadialGradient(cx-rad*0.35,cy-rad*0.35,rad*0.1,cx,cy,rad);g.addColorStop(0,"rgba(255,255,255,.55)");g.addColorStop(0.25,c.hex);g.addColorStop(1,c.hex);ctx.beginPath();ctx.arc(cx,cy,rad,0,7);ctx.fillStyle=g;ctx.fill();if(showNum&&cell>=14){ctx.fillStyle=lum(...c.rgb)>150?"rgba(0,0,0,.7)":"rgba(255,255,255,.9)";ctx.font=`${Math.round(cell*0.4)}px ${getComputedStyle(document.body).getPropertyValue('--mono')}`;ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText(c.code,cx,cy+1);}}
+  if(showGrid){ctx.strokeStyle="rgba(0,0,0,.12)";ctx.lineWidth=1;for(let x=0;x<=W;x++){const px=pad+x*cell+.5;ctx.beginPath();ctx.moveTo(px,pad);ctx.lineTo(px,pad+H*cell);ctx.stroke();}for(let y=0;y<=H;y++){const py=pad+y*cell+.5;ctx.beginPath();ctx.moveTo(pad,py);ctx.lineTo(pad+W*cell,py);ctx.stroke();}ctx.fillStyle="#6a6f78";ctx.font="10px var(--mono)";ctx.textBaseline="middle";ctx.strokeStyle="rgba(0,0,0,.28)";for(let x=0;x<=W;x+=5){const px=pad+x*cell+.5;ctx.beginPath();ctx.moveTo(px,pad);ctx.lineTo(px,pad+H*cell);ctx.stroke();ctx.textAlign="center";if(x<W)ctx.fillText(x,pad+x*cell+cell/2,pad/2);}for(let y=0;y<=H;y+=5){const py=pad+y*cell+.5;ctx.beginPath();ctx.moveTo(pad,py);ctx.lineTo(pad+W*cell,py);ctx.stroke();ctx.textAlign="center";if(y<H)ctx.fillText(y,pad/2,pad+y*cell+cell/2);}}
+  window._exportName=`拼豆图纸_${W}x${H}.png`;}
+function bead(x,y,s,c){const r=s*0.5,cx=x+r,cy=y+r;rrect(ctx,x+s*0.03,y+s*0.03,s*0.94,s*0.94,s*0.32);ctx.fillStyle=c.hex;ctx.fill();const hi=ctx.createRadialGradient(cx-r*0.4,cy-r*0.55,r*0.1,cx,cy,r*1.15);hi.addColorStop(0,"rgba(255,255,255,.5)");hi.addColorStop(0.45,"rgba(255,255,255,0)");hi.addColorStop(1,"rgba(0,0,0,.1)");ctx.fillStyle=hi;ctx.fill();ctx.beginPath();ctx.arc(cx,cy,s*0.13,0,7);ctx.fillStyle=rgbStr(shade(c.rgb,-0.18));ctx.fill();ctx.beginPath();ctx.arc(cx-s*0.03,cy-s*0.03,s*0.07,0,7);ctx.fillStyle=rgbStr(shade(c.rgb,0.12));ctx.fill();}
+function drawFinished(){cv.className="";const{W,H,map,pal,scene,bg}=STATE;const cell=Math.max(5,Math.min(22,Math.floor(560/Math.max(W,H))));const artW=W*cell,artH=H*cell;let mat=0,fr=0,ring=0,outer=24;if(scene==="frame"){mat=Math.round(cell*2.4);fr=Math.round(cell*1.2);outer=44;}if(scene==="keychain"){ring=Math.round(cell*2.4);outer=30;}const cw=artW+(mat+fr)*2+outer*2,ch=artH+(mat+fr)*2+outer*2+ring;cv.width=cw;cv.height=ch;const dark=bg==="#2a2d33";const bgGrad=ctx.createLinearGradient(0,0,0,ch);bgGrad.addColorStop(0,dark?"#33363d":"#fff");bgGrad.addColorStop(1,bg);ctx.fillStyle=bgGrad;ctx.fillRect(0,0,cw,ch);const ox=outer+fr+mat,oy=outer+fr+mat+ring;
+  if(scene==="frame"){ctx.save();ctx.shadowColor="rgba(0,0,0,.28)";ctx.shadowBlur=30;ctx.shadowOffsetY=14;rrect(ctx,outer,outer+ring,artW+(mat+fr)*2,artH+(mat+fr)*2,8);ctx.fillStyle=dark?"#1c1e22":"#3a2e24";ctx.fill();ctx.restore();rrect(ctx,outer+fr,outer+ring+fr,artW+mat*2,artH+mat*2,4);ctx.fillStyle=dark?"#202329":"#f7f3ea";ctx.fill();ctx.strokeStyle="rgba(0,0,0,.08)";ctx.lineWidth=1;rrect(ctx,ox-2,oy-2,artW+4,artH+4,3);ctx.stroke();}else{ctx.save();ctx.shadowColor="rgba(0,0,0,.18)";ctx.shadowBlur=18;ctx.shadowOffsetY=8;rrect(ctx,ox,oy,artW,artH,cell*0.4);ctx.fillStyle=bg;ctx.fill();ctx.restore();}
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const idx=map[y*W+x];if(idx<0)continue;bead(ox+x*cell,oy+y*cell,cell,pal[idx]);}
+  if(scene==="keychain"){const kx=ox+artW/2,ky=oy-ring*0.45,Rr=ring*0.42;const mg=ctx.createLinearGradient(kx-Rr,ky-Rr,kx+Rr,ky+Rr);mg.addColorStop(0,"#e9ecef");mg.addColorStop(.5,"#aeb4bd");mg.addColorStop(1,"#7c828b");ctx.lineWidth=ring*0.18;ctx.strokeStyle=mg;ctx.beginPath();ctx.arc(kx,ky,Rr,0,7);ctx.stroke();ctx.beginPath();ctx.arc(kx,ky+Rr*0.9,Rr*0.34,0,7);ctx.lineWidth=ring*0.12;ctx.stroke();}
+  window._exportName=`拼豆成品_${scene}_${W}x${H}.png`;}
+
+function loadFile(f){if(!f||!f.type.startsWith("image/"))return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{img=im;crop=null;$("cropField").style.display="block";drawSrc();compute();};im.src=e.target.result;};r.readAsDataURL(f);}
+$("file").addEventListener("change",e=>loadFile(e.target.files[0]));
+$("addBtn").addEventListener("click",e=>{e.stopPropagation();$("file").click();});
+$("empty").addEventListener("click",()=>$("file").click());
+const drop=$("drop");["dragenter","dragover"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add("hot");}));["dragleave","drop"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove("hot");}));drop.addEventListener("drop",e=>loadFile(e.dataTransfer.files[0]));
+const live=(id,fn)=>$(id).addEventListener("input",e=>{fn&&fn(e.target.value);compute();});
+$("w").addEventListener("input",e=>{$("wLbl").textContent=e.target.value;compute();});
+document.querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{$("w").value=b.dataset.w;$("wLbl").textContent=b.dataset.w;compute();}));
+live("bright",v=>$("brLbl").textContent=v);live("contrast",v=>$("coLbl").textContent=v);live("sat",v=>$("saLbl").textContent=v);live("poster",v=>$("poLbl").textContent=v<2?"关":v+"级");
+$("dither").addEventListener("change",compute);["pal","optWhite"].forEach(id=>$(id).addEventListener("change",compute));
+["optNum","optGrid"].forEach(id=>$(id).addEventListener("change",()=>{if(STATE.mode==="chart")render();}));
+$("zoom").addEventListener("input",e=>{$("zLbl").textContent=e.target.value;if(STATE.mode==="chart")render();});
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active"));b.classList.add("active");STATE.mode=b.dataset.mode;$("scenebar").classList.toggle("show",STATE.mode==="preview");$("dlImg").textContent=STATE.mode==="chart"?"保存图纸":"保存成品图";render();}));
+$("sceneSeg").addEventListener("click",e=>{const t=e.target.closest("[data-scene]");if(!t)return;$("sceneSeg").querySelectorAll("button").forEach(x=>x.classList.remove("sel"));t.classList.add("sel");STATE.scene=t.dataset.scene;render();});
+$("bgSeg").addEventListener("click",e=>{const t=e.target.closest("[data-bg]");if(!t)return;$("bgSeg").querySelectorAll("button").forEach(x=>x.classList.remove("sel"));t.classList.add("sel");STATE.bg=t.dataset.bg;render();});
+// 导出:优先用 iOS 分享面板(可存到相册),否则下载
+$("dlImg").addEventListener("click",()=>{if(!img)return;const name=window._exportName||"拼豆.png";cv.toBlob(async blob=>{const file=new File([blob],name,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file]});return;}catch(e){}}const a=document.createElement("a");a.download=name;a.href=URL.createObjectURL(blob);a.click();},"image/png");});
+$("dlList").addEventListener("click",()=>{if(!window._listText)return;navigator.clipboard?.writeText(window._listText).then(()=>{const b=$("dlList"),t=b.textContent;b.textContent="已复制 ✓";setTimeout(()=>b.textContent=t,1400);});});
+</script>
